@@ -1,0 +1,42 @@
+# FastAPI y servidor
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+
+# Validación de datos
+pydantic==2.5.0
+
+# YouTube y descarga de videos
+yt-dlp==2023.11.16
+google-api-python-client==2.108.0
+google-auth-httplib2==0.1.1
+google-auth-oauthlib==1.1.0
+
+# Reproducción de audio (opcional, para servidor)
+python-vlc==3.0.18121
+
+# Base de datos
+# sqlite3 viene incluido con Python por defecto
+
+# Utilidades
+requests==2.31.0
+aiofiles==23.2.1
+python-multipart==0.0.6
+
+# Logging y configuración
+python-dotenv==1.0.0
+
+# CORS y middleware
+starlette==0.27.0
+
+# Autenticación (para futuras implementaciones)
+passlib[bcrypt]==1.7.4
+python-jose[cryptography]==3.3.0
+
+# Testing (opcional)
+pytest==7.4.3
+pytest-asyncio==0.21.1
+httpx==0.25.2
+
+# Desarrollo
+black==23.11.0
+flake8==6.1.0
